@@ -1,0 +1,59 @@
+8BIT  /  KP 502030 and blue TTP223
+Fit prototype 01  |  millimetres  |  print at 100%
+
+This is a modification of the supplied 8bit22 project by tipflow. Use the
+original instructions for the rest of the robot. Replace the original lid
+and red sensor installation with these steps. The original keychain slot
+is covered. Do not hang the robot by the slip-on touch cap.
+
+PRINT
+Open 8bit22-KP502030-BlueTouch.3mf as a project, then re-slice plate 3.
+The original embedded thumbnails and original assembly PDF show the old
+lid. Check the actual objects in Prepare. "KP502030 - raised frame" and
+"TTP223 - touch cap" are the two new pieces. The other 23 are unchanged.
+The two separate STLs are alternatives if you have already printed the body.
+Use the supplied orientation. The cap prints flat face down. The frame
+prints with the wide square rim on the bed and the original tabs up. Preview
+supports at the tabs and curved ends. Remove supports and deburr before fitting.
+The top is about 12.9 mm taller. The cap measures about 32 mm square.
+
+FIT CHECK
+Measure the wrapped pack including the taped ends. A seller lists KP 502030
+as 33 x 21 x 5 mm. Individual packs vary. Check yours before final assembly.
+The optional dummy STL is that size and is separate from the robot project.
+Fit it upright, 33 mm vertical and 21 mm left to right, between the boards.
+Check the shell, frame and cap with your actual boards and cable routing.
+Do this unpowered. The dummy does not include the leads. Allow room for
+the wires to curve. Check that no sharp pin, joint or printed edge can touch
+the pouch. Leave expansion clearance. Never bend or compress the LiPo to
+make it fit. Secure the thinner pack against movement without clamping it.
+
+ASSEMBLY
+1. The blue TTP223 must fit a 25.7 mm square opening. The check assumes
+   a 24 x 24 mm board with components and solder within 4.05 mm thickness.
+   The projecting three-pin header in the photo will interfere. Use a
+   headerless board or remove the header and use flexible low-profile leads.
+2. Fit the frame in the original lid orientation. The centre tongue goes
+   toward the display. The two corner tabs go toward the rear. Guide the
+   sensor wires up through the opening and check for pinching.
+3. Centre the sensor inside the cap with the circular touch pad against
+   the thin roof. Use thin nonconductive double-sided tape on flat margins.
+   Check touch response through the roof. The calculation allows 0.15 mm
+   tape and 4.6 mm between the example pack and sensor before routing wires.
+4. Slide the cap over the rim. It is a slip fit with 0.31 mm nominal gap
+   per side. Use a small strip of removable tape at the outside seam to
+   retain it. The cap does not snap into place. Avoid pulling on the wires.
+
+VERIFICATION
+Digital checks cover the printed shell, tray, frame, cap and simplified
+battery and sensor blocks. The ESP32, OLED, charger, wire bends and solder
+are not included in the interference calculation. No physical print, circuit
+or touch-response test has been performed.
+
+Battery listing
+https://zbotic.in/product/kp-original-502030-500mah-3-7vsingle-cell-rechargeable-lipo-battery/
+Blue sensor reference
+https://adiy.in/shop/ttp223-touch-sensor-module-blue/
+Original project
+https://github.com/Thisshonrobert/8-bit-Animated-emojis
+
