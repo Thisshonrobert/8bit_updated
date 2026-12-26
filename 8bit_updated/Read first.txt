@@ -1,59 +1,118 @@
-8BIT  /  KP 502030 and blue TTP223
-Fit prototype 01  |  millimetres  |  print at 100%
+8BIT R2   |   SHOP ORDER 01   |   FIT TEST ONLY
+================================================
 
-This is a modification of the supplied 8bit22 project by tipflow. Use the
-original instructions for the rest of the robot. Replace the original lid
-and red sensor installation with these steps. The original keychain slot
-is covered. Do not hang the robot by the slip-on touch cap.
+Print PRINT-FIRST-R2-5-parts.3mf once. Five separate solids, one plate.
+Do not print the full project or the individual STLs with this order.
 
-PRINT
-Open 8bit22-KP502030-BlueTouch.3mf as a project, then re-slice plate 3.
-The original embedded thumbnails and original assembly PDF show the old
-lid. Check the actual objects in Prepare. "KP502030 - raised frame" and
-"TTP223 - touch cap" are the two new pieces. The other 23 are unchanged.
-The two separate STLs are alternatives if you have already printed the body.
-Use the supplied orientation. The cap prints flat face down. The frame
-prints with the wide square rim on the bed and the original tabs up. Preview
-supports at the tabs and curved ends. Remove supports and deburr before fitting.
-The top is about 12.9 mm taller. The cap measures about 32 mm square.
+BACK ROW (left to right)    Shell | Electronics tray | Raised frame
+FRONT ROW                   Touch cap | Dummy battery
+The gauge is a plastic test block. It does not go in the finished robot.
 
-FIT CHECK
-Measure the wrapped pack including the taped ends. A seller lists KP 502030
-as 33 x 21 x 5 mm. Individual packs vary. Check yours before final assembly.
-The optional dummy STL is that size and is separate from the robot project.
-Fit it upright, 33 mm vertical and 21 mm left to right, between the boards.
-Check the shell, frame and cap with your actual boards and cable routing.
-Do this unpowered. The dummy does not include the leads. Allow room for
-the wires to curve. Check that no sharp pin, joint or printed edge can touch
-the pouch. Leave expansion clearance. Never bend or compress the LiPo to
-make it fit. Secure the thinner pack against movement without clamping it.
+FOR THE PRINT SHOP
+------------------
+This portable 3MF contains geometry and placement. Select the local printer
+profile and retain the five separate parts. Use millimetres at 100% in all
+axes. Keep their orientations. If the bed is smaller, rearrange or split
+the job without scaling. The layout fits a 180 x 180 mm bed.
 
-ASSEMBLY
-1. The blue TTP223 must fit a 25.7 mm square opening. The check assumes
-   a 24 x 24 mm board with components and solder within 4.05 mm thickness.
-   The projecting three-pin header in the photo will interfere. Use a
-   headerless board or remove the header and use flexible low-profile leads.
-2. Fit the frame in the original lid orientation. The centre tongue goes
-   toward the display. The two corner tabs go toward the rear. Guide the
-   sensor wires up through the opening and check for pinching.
-3. Centre the sensor inside the cap with the circular touch pad against
-   the thin roof. Use thin nonconductive double-sided tape on flat margins.
-   Check touch response through the roof. The calculation allows 0.15 mm
-   tape and 4.6 mm between the example pack and sensor before routing wires.
-4. Slide the cap over the rim. It is a slip fit with 0.31 mm nominal gap
-   per side. Use a small strip of removable tape at the outside seam to
-   retain it. The cap does not snap into place. Avoid pulling on the wires.
+Use the same calibrated printer, nozzle, material and process planned for
+the final set. Suggested FDM baseline is plain nonconductive PLA, 0.4 mm
+nozzle, 0.16 mm layers, 0.20 mm first layer, 0.42 mm line width, 2 or 3
+perimeters and 15% infill. Use a smooth plate and calibrated first-layer
+compensation. Avoid conductive or metal-filled filament over the sensor.
 
-VERIFICATION
-Digital checks cover the printed shell, tray, frame, cap and simplified
-battery and sensor blocks. The ESP32, OLED, charger, wire bends and solder
-are not included in the interference calculation. No physical print, circuit
-or touch-response test has been performed.
+Slice and inspect before printing. Please send a preview if any tab, wall
+or slot vanishes or any support cannot be reached. Do not enlarge the whole
+model or fuse parts. Use removable local supports where needed.
 
-Battery listing
-https://zbotic.in/product/kp-original-502030-500mah-3-7vsingle-cell-rechargeable-lipo-battery/
-Blue sensor reference
-https://adiy.in/shop/ttp223-touch-sensor-module-blue/
-Original project
-https://github.com/Thisshonrobert/8-bit-Animated-emojis
+* Shell upright. Check the long bridge over the display, USB area, side
+  sockets and upper stops. Keep support scars away from the board grooves.
+* Tray flat base down. Check the connector bridge and narrow rear guides.
+* Frame square rim down, fingers up. Inspect the curved ledges around
+  13-14 mm above the bed. Keep supports off the locating fingers if possible.
+* Cap outside face down, open side up. The small recessed touch area has
+  an approximately 9 mm bridge. Inspect the first spanning layer. Bridge
+  cleanly or support locally from the bed and clean the exposed recess.
+  Keep the flat interior touch surface smooth. Do not puncture or thin it.
+* Gauge wide face down. No supports. Check the finished 33 x 21 x 5 mm
+  dimensions and tell us about any dimensional drift.
+
+Remove supports with the small features supported by hand. No levering
+against tabs or sockets. Return all five parts loose. Do not glue them.
+
+OWNER   |   CHECK BEFORE ASSEMBLY
+---------------------------------
+The design is based on tipflow's 8bit22. Its original PDF in the full 3MF
+is useful for the remaining body parts only. Ignore the old lid, red touch
+board, keychain and old top assembly. R2 adds about 14.3 mm of height.
+Use the matched R2 shell, tray, frame and cap. Do not mix prototype versions.
+
+Measure the actual parts including tape, headers, connectors and solder.
+The digital test used these rectangular envelopes in millimetres. They
+represent examples, not guaranteed maximums or complete electronics.
+
+  OLED board                   26.5 wide x 27 high x 1.6 thick
+  ESP32-C3 board               19 wide x 22.5 high x 1.6 thick
+  TP4056 board                 18.02 wide x 28 high x 1.6 thick
+  Battery, wrapped             21 wide x 33 high x 5 thick
+  Blue TTP223 PCB              24 square x 1.6 thick, header removed
+  Component zone on top       20 wide x 9.5 deep x 2.2 high at rear
+
+1. Work unpowered with the battery disconnected. Check the empty frame
+   against the shell. Point the centre tongue toward the display and the
+   two narrow fingers to the rear. The fingers locate the frame. Do not
+   force them or expect a snap. Check the tray from below. Stop if it binds.
+2. Dry-fit the boards. The OLED faces the window, the controller sits
+   behind it and the charger sits at the rear. Check USB plug insertion
+   and removal without stressing either board. Check every pin and joint.
+   Use thin insulating shims at board edges only if a board moves.
+3. Put the plastic dummy upright between the boards, 33 mm vertical,
+   21 mm across. Try closing everything with the intended wires in place.
+   Check for snags and pinch points. The gauge excludes the leads.
+4. Inspect the blue sensor before removing its header. Use a headerless
+   board or have a technician remove the projecting pins. Use flexible
+   leads with low-profile joints. Orient the circular electrode toward
+   the recessed touch area at the front and the connection pads toward
+   the rear. The board sits inside the cap with its touch face upward.
+   The underside of the recess has a flat 12.2 x 11.4 mm contact land
+   centred 4.8 mm toward the front. The surrounding roof is relieved by
+   2.4 mm. Check the chip and solder do not foul the contact land.
+5. Centre the PCB to within about 0.3 mm. Attach the clear, flat electrode
+   area to the land with thin, nonconductive transfer tape (0.15 mm assumed).
+   Avoid foam or an air gap over the electrode. Test first with temporary
+   attachment. Do not crush components to make the board sit flat.
+6. Feed the leads through the rear-centre notch in the frame. Provide a
+   service loop away from the cell. Anchor wires to plastic away from
+   moving parts. Check the actual route. About 6.05 mm separates the
+   modelled pack and PCB before underside solder, cables and tolerances.
+7. Slide the cap straight over the frame, recess toward the display.
+   Flat-side gap is 0.36 mm per side. Use removable nonconductive tape
+   across both cap/frame and frame/shell seams after testing. Never lift
+   by the cap or attach a keychain. The top is removable, not latched.
+8. Only substitute the actual cell after the gauge test. Secure the cell
+   against movement with a suitable nonconductive restraint at the tray,
+   preserving expansion room. Insulate sharp joints and edges. Do not
+   clamp the cell or pull its wires. Stop for pressure, damage or pinching.
+   Verify polarity, charge current against the cell specification and
+   the power circuit separately before energising. This is a fit test.
+9. With a verified power setup, test wake/sleep repeatedly through the
+   recess, then check for false touches while idle and handling the case.
+   If it binds, shifts or misses touches, pause the order and record the
+   measurements and photos. Do not force the parts.
+
+SECOND ORDER   |   ONLY AFTER PASSING THE TESTS
+-----------------------------------------------
+The complete 8bit22-KP502030-BlueTouch.3mf has 25 parts on three plates.
+For a fresh complete set, slice ALL three plates using the shop profile.
+Plate 1 white 7, plate 2 blue 8, plate 3 grey 10. No gauge in this file.
+To reuse the four good robot parts, skip R2 shell on plate 1 and R2
+electronics tray, KP502030 - raised frame and TTP223 - touch cap on plate 3.
+This leaves 21 pieces. The separate STLs are optional spares only.
+
+The revised arms are outside the five-part order. Test one pivot before
+finishing the rest if practical. Check rotation and retention without
+forcing it. The smallest buttons and tabs need careful support removal.
+
+Digital checks do not certify the printer, board variants, wiring, cell
+safety, sensor response, complete moving assembly or durability.
 
