@@ -1,10 +1,18 @@
 # 8bit R2 · KP 502030 and blue TTP223
 
-**Order the five-part prototype first.** This is a digital fit revision. A physical assembly and a shop slicer preview are still needed before ordering the full robot.
+## Full robot order
+
+1. For the estimate, send the [single STL](8bit_updated/STL/8bit-R2-Full-25-parts.stl). It holds all 25 loose parts in one layout. Ask for a quote for three colours including support removal.
+2. For printing, send the [25-part STL ZIP](8bit_updated/STL/8bit-R2-25-STLs.zip). Extract it and print each file once in its folder colour. White 7, blue 8, grey 10. Use 100% scale in millimetres and return the parts loose.
+3. Both versions contain the same robot. Print only one set. The electronics and soldering are separate. [Assembly instructions](8bit_updated/Read%20first.txt)
+
+## Optional five-part fit test
+
+The full robot has passed digital geometry checks only. A physical fit test first reduces the risk of reprinting parts.
 
 [Shop package ZIP](Shop-R2.zip) · [Prototype 3MF](8bit_updated/PRINT-FIRST-R2-5-parts.3mf) · [Assembly and test instructions](8bit_updated/Read%20first.txt)
 
-The ZIP contains only the one-plate prototype and the shop order sheet. Send that ZIP to the shop. Do not send the entire repository as a print order. Print one of each at 100% in millimetres. The shop must choose a printer profile and slice the geometry.
+The ZIP contains only the one-plate prototype and the shop order sheet. Use that ZIP only for the five-part test. Do not send the entire repository as a print order. Print one of each at 100% in millimetres. The shop must choose a printer profile and slice the geometry.
 
 | Back row | Front row |
 |---|---|
